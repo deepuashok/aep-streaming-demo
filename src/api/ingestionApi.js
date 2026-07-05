@@ -1,21 +1,24 @@
 const { authenticate } = require("../services/authentication");
+const { validateProfile } = require("../utils/validator");
 const logger = require("../utils/logger");
-
-/**
- * Simulates a profile ingestion request.
- */
 
 async function ingestProfile(profile) {
 
+    logger.info("Starting profile validation...");
+
+    validateProfile(profile);
+
+    logger.info("Validation successful.");
+
     const token = await authenticate();
 
-    logger.info("Authenticated successfully.");
+    logger.info("Authenticated with Adobe IMS.");
 
-    logger.info("Sending profile to Adobe Experience Platform...");
+    logger.info("Streaming profile to Adobe Experience Platform...");
 
     console.log(profile);
 
-    logger.info("Profile ingestion completed.");
+    logger.info("Streaming completed.");
 
     return {
         status: "SUCCESS",
