@@ -1,0 +1,16 @@
+{
+  "person": {
+    "firstName": "Deepa",
+    "lastName": "Ashok",
+    "email": "deepa@example.com",
+    "mobileNumber": "+919999999999"
+  },
+  "identityMap": {
+    "Email": [
+      {
+        "id": "deepa@example.com",
+        "primary": true
+      }
+    ]
+  }
+}

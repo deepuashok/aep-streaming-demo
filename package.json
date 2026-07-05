@@ -1,0 +1,18 @@
+{
+  "name": "aep-streaming-demo",
+  "version": "1.0.0",
+  "description": "Sample Adobe Experience Platform Streaming Demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "adobe",
+    "aep",
+    "ajo",
+    "martech"
+  ],
+  "author": "Deepa Ashok",
+  "license": "MIT"
+}
